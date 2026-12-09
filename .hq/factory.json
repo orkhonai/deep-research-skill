@@ -1,0 +1,4 @@
+{
+  "test": "python3 skills/deep-research/scripts/reportcheck.py --selftest",
+  "merge": "squash"
+}
